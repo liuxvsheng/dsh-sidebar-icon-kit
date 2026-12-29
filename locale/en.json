@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Sidebar icon kit",
+    "description": "Switches the cost meter sidebar to its icon layout and merges the iPhone pairing button into the same row for a compact sidebar footer.",
+    "detail": "docs/DETAIL.md"
+  }
+}

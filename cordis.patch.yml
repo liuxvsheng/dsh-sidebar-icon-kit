@@ -1,0 +1,4 @@
+# dsh-sidebar-icon-kit：把费用图标布局和底栏配对按钮并排作为同一个插件交付。
+- insert:
+    - id: sidebar-icon-kit
+      name: dsh-sidebar-icon-kit
